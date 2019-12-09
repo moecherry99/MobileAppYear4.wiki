@@ -1,2 +1,116 @@
 # Developer Diary for Gym Rat
-Moving file contents to here.
+11th October
+-Started Github repository.
+
+12th October
+-Requested assets from game creator Tomas to start developing.
+
+15th October
+-Assets received from Tomas, uploading to Github.
+-Project uploaded to Github.
+-Starting to learn Unity 2D development. 
+
+21st October 
+-Added player model from standard assets on Unity site.
+-Added player collision with Protein shakes.
+
+26th October
+-Updated github repository, removed old files to refresh repository.
+
+29th October
+-Sorted out file hierarchy on Github, working on menu UI on game startup and pause menu with referenced video.
+-Finished menu layout and trigger events for button clicks.
+-Working on pause menu inside of game with quit, options and save functionalities.
+
+6th November
+-Moved all files to other repository. Old development can be seen at https://github.com/moecherry99/MobAppUnityGymRat
+-Added DeathZone script and GameObject so that the player dies if falling below a certain y axis.
+
+7th November
+-Added background sprite for colour, adding few platforms and enemy AI sprite for first level.
+
+8th November
+-Uploaded changes to Github from previous day.
+
+11th November
+-Completion Trigger/Panel added for level one. 
+-TO DO -> Add level two scene and transition to it when triggering finish, also added buttons to "Retry" or "Proceed" or "Exit to Main Menu" when finishing.
+
+12th November
+-Added an end level menu that is half working (need quit to work properly and next level scene to load) and added a moving platform.
+-Adapting moving platform on to the enemy in the level to get it to transform from position A to position B.
+-Level two scene successfully added, enemy movement needed and proper sprite for end of level.
+
+-Enemy movement added, when trying to return to main menu the scene does not work as buttons do not activate after.
+-Added EventSystem to Menu Scene, fixed the problem as "Force Module Active" was not checked initially.
+
+14th November
+-Expanded level size for level one, added more platforms and will develop in debt levels in future.
+
+---------------------30th November Onwards--------------------------------
+-Functionality for "Vendor" NPC at end of level should be implemented soon. 
+-Proper AI functionality (chase target on sight).
+-Proper menu layout as suggested in Design Document.
+-Saving game files.
+-Proper buttons for Phone usage.
+-Protein Shake UI (add 1 for pickup) and spend at vendor for ***cosmetic upgrades.***
+----------------------------------------------------------------------------------------
+-Had trouble committing to github, files deleted and re-uploaded (just txt files).
+26th November
+-Recieved additional assets from Tomas to continue with project development.
+
+28th November
+-Project development has slowed due to other projects underway. Small changes have been made but have not been uploaded to git as they were not necessary.
+
+2nd December
+-Recieved more assets from Tomas, implemented them into the game and have made a proper character model. Animations are underway.
+
+3rd-6th December
+-Created new ground sprite for aesthetic appeal.
+-Added vendor page with proper panel, must include protein functionality.
+
+TO DO : 
+Protein Buy items
+Centaur enemy shoot.
+Centaur + Rhino walk animations.
+(Checkpoint).
+Buttons for Phone Functionality.
+Last two level scenes + design.
+Finish Panda anim by flipping Y axis.
+
+8th December
+-Added Sounds from Protein Shakes, not working as intended(wanted them to only play sound when picked up). Instead they radiate a sound when close to them.
+-Added references from YT songs on levels.
+-Panda walk sprite animation added, not flipping as its Y axis rotates. Working on solution.
+
+9th December
+-Rhino Walk anim working, updated panda anim and working properly, player anim for walking to be updated next.
+-Music added to second and third level, need to add centaur shoot for third level.
+
+-Possibly some data storage to be added to save protein shakes to next level.
+-Add in Sprite update when buying cosmetics, maybe change up rat anim in 2nd/3rd levels.
+-Pause button functionality.
+-Phone button functionality.
+-(Saving and Checkpoints).
+-Update levels accordingly with good design.
+-Update Menu Panels.
+
+-Rat Walk animation causing problems, may need to keep it as it is. 
+
+9th December 20:30
+-Added phone button functionality, disabled canvas as still in development.
+-Not using Checkpoints and Saving for game and not updating sprite on protein shake buying off vendor.
+^ Discussed this with Tomas.
+
+TO DO:
+-Centaur shoot arrows and AI movement for extra enemies.
+-Pause functionality
+-Level design to be updated
+-Menu panels to be updated
+-Test cases
+
+
+
+
+
+
