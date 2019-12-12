@@ -129,3 +129,6 @@ TO DO:
 
 -Test cases
 -Vendor function working somehow
+
+12th December 18:32pm
+-Project finished. Vendor function not working as wanted and may fix later in bugs.
