@@ -1,0 +1,40 @@
+# References for Project (Gym Rat)
+
+Brackeys YouTube tutorial for 2D game development in Unity 
+https://www.youtube.com/watch?v=UbPiCgCkHTE&t=277s
+
+Menu UI for Unity
+https://www.youtube.com/watch?v=zc8ac_qUXQY
+
+End Level Helpers Unity2D
+https://www.youtube.com/watch?v=QJBL9eHBsso
+https://www.youtube.com/watch?v=Iv7A8TzreY4
+
+Moving Platform
+https://www.youtube.com/watch?v=4R_AdDK25kQ
+
+Item pickup helper
+https://www.youtube.com/watch?v=XnKKaL5iwDM
+
+Enemy AI and Pathfinding
+https://www.youtube.com/watch?v=jvtFUfJ6CP8
+
+Player Attacks
+https://www.youtube.com/watch?v=1QfxdUpVh5I
+
+Item Counter + Text UI
+https://www.youtube.com/watch?v=-EIXQHxoicg
+
+All Music Files
+https://www.youtube.com/watch?v=uqBGyHaQBmQ - Vendor Scene
+https://www.youtube.com/watch?v=rOaqRykGe54 - First Level Scene
+https://www.youtube.com/watch?v=jzSmuyARktE - Second Level Scene
+https://www.youtube.com/watch?v=5aVQcy1mOaM - Third Level Scene 
+
+Cross Platform Input
+https://www.youtube.com/watch?v=RqomLumqwCk
+
+Pause Menu
+https://www.youtube.com/watch?v=JivuXdrIHK0&t=38s
+
+
