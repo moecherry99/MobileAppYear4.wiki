@@ -1,4 +1,5 @@
 # Developer Diary for Gym Rat
+
 11th October
 -Started Github repository.
 
@@ -47,14 +48,14 @@
 14th November
 -Expanded level size for level one, added more platforms and will develop in debt levels in future.
 
----------------------30th November Onwards--------------------------------
+30th November Onwards
 -Functionality for "Vendor" NPC at end of level should be implemented soon. 
 -Proper AI functionality (chase target on sight).
 -Proper menu layout as suggested in Design Document.
 -Saving game files.
 -Proper buttons for Phone usage.
 -Protein Shake UI (add 1 for pickup) and spend at vendor for ***cosmetic upgrades.***
-----------------------------------------------------------------------------------------
+
 -Had trouble committing to github, files deleted and re-uploaded (just txt files).
 26th November
 -Recieved additional assets from Tomas to continue with project development.
@@ -109,8 +110,22 @@ TO DO:
 -Menu panels to be updated
 -Test cases
 
+-Pause functionality working.
 
+11th December - Finishing Touches
+-Level two almost done, do level three.
+-Do something about vendor buy function. Not working properly.
+-Test cases
+-Add in Centaur
+-Update menu panel
 
+12th December
+-Attempted upgrade on speed or damage functions for vendor, not successful.
+-Centaur added.
+-Menu panel updated.
+-Level three done.
 
+TO DO:
 
-
+-Test cases
+-Vendor function working somehow
