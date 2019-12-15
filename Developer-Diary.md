@@ -132,3 +132,6 @@ TO DO:
 
 12th December 18:32pm
 -Project finished. Vendor function not working as wanted and may fix later in bugs.
+
+15th December
+-Had to add minor bug fix to project. Layers were incorrect.
